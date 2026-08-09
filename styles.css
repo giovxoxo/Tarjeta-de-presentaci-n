@@ -1,0 +1,112 @@
+/* ==========================================
+   ESTILOS GENERALES (FONDO BLANCO / CLARO)!!
+   ========================================== */
+body {
+    background-color: #ffffff;
+    font-family: 'Comic Sans MS', 'Arial', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 10px;
+}
+
+/* ==========================================
+   CONTENEDOR DE LA TARJETA!!!
+   Width, Height, Margin y Padding integrados
+   ========================================== */
+.card-container {
+    width: 480px;
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    padding: 20px 0;
+    box-sizing: border-box;
+}
+
+/* ==========================================
+   BANDERAS ONDULADAS CON ESTRELLAS (BORDES)!!
+   ========================================== */
+.banner-stars {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.banner-top {
+    margin-bottom: 10px;
+}
+
+.banner-bottom {
+    margin-top: 15px;
+}
+
+/* ==========================================
+   ILUSTRACIÓN PRINCIPAL!!
+   ========================================== */
+.main-illustration {
+    width: 90%;
+    max-width: 420px;
+    height: auto;
+    margin: 5px 0 15px 0;
+}
+
+/* ==========================================
+   SECCIÓN DE TEXTO (BIO CENTRADA!!)
+   Propiedades de texto, colores lavanda
+   ========================================== */
+.bio-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    color: #9d81ba; /* Tono violeta pastel */
+    width: 100%;
+}
+
+.bio-row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    font-size: 15px;
+    line-height: 1;
+}
+
+/* Estilos de elementos específicos */
+.name {
+    font-weight: bold;
+    font-style: italic;
+    font-size: 18px;
+    color: #a88dca;
+}
+
+.age {
+    font-weight: bold;
+    font-size: 16px;
+    color: #9373ba;
+}
+
+.pronouns, .language {
+    font-weight: bold;
+    color: #a282c9;
+}
+
+.language {
+    font-style: italic;
+}
+
+.symbol, .slash, .decor-symbols, .kaomoji {
+    color: #bfa3e3;
+    font-size: 13px;
+}
+
+/* Tamaño de los GIFs dentro del texto */
+.inline-gif {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+}
